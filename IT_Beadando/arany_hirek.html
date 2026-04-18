@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arany Hírek – Nyugdíjas Újság</title>
+    <link rel="stylesheet" href="stilus.css" />
+</head>
+<body>
+
+    <header>
+        <h1>Arany Hírek</h1>
+        <p class="alcim">Magyarország vezető nyugdíjas újsága</p>
+        <p class="datum">2026. április 18., szombat</p>
+    </header>
+
+    <nav>
+        <a href="#fooldal">Főoldal</a>
+        <a href="#hirek">Hírek</a>
+        <a href="#receptek">Receptek</a>
+        <a href="#latnivalok">Látnivalók</a>
+    </nav>
+
+    <main>
+
+        <div id="fooldal" class="oldal">
+            <h2 class="szekciocim">Üdvözöljük!</h2>
+            <p style="margin-bottom: 28px; font-size: 1.1rem;">
+                Kedves Olvasónk! Az <strong>Arany Hírek</strong> az idősebb korosztálynak szól:
+                friss hírek, ízletes receptek és érdekes látnivalók egy helyen, nagy betűkkel és egyszerűen.
+            </p>
+
+            <h2 class="szekciocim">Friss hírek</h2>
+            <div class="fooldal-racs">
+                <a href="#hirek" class="fooldal-kartya">
+                    <span class="kategoria-cimke">Egészség</span>
+                    <h3>Tavaszi séták jótékony hatása az idősek szívére</h3>
+                    <p>Az orvosok szerint napi 30 perces gyaloglás csökkenti a szív- és érrendszeri betegségek kockázatát.</p>
+                </a>
+                <a href="#hirek" class="fooldal-kartya">
+                    <span class="kategoria-cimke">Kultúra</span>
+                    <h3>Ingyenes koncertek nyugdíjasoknak Budapesten</h3>
+                    <p>Április hónapban több helyszínen tartanak ingyenes hangversenyeket az idősek számára.</p>
+                </a>
+                <a href="#hirek" class="fooldal-kartya">
+                    <span class="kategoria-cimke">Pénzügy</span>
+                    <h3>Nyugdíjak emelkedése – mi várható 2026-ban?</h3>
+                    <p>A szakértők szerint az idei évben 6-8%-os emelés várható.</p>
+                </a>
+            </div>
+
+            <h2 class="szekciocim">Receptek</h2>
+            <div class="fooldal-racs">
+                <a href="#recept1" class="fooldal-kartya">
+                    <h3>Vasárnapi sertéspörkölt galuskával</h3>
+                    <p>Igazi magyaros pörkölt. 90 perc, 6 adag</p>
+                </a>
+                <a href="#recept2" class="fooldal-kartya">
+                    <h3>Meggyes pite</h3>
+                    <p>Klasszikus házi sütemény. 60 perc, 8 adag</p>
+                </a>
+                <a href="#recept3" class="fooldal-kartya">
+                    <h3>Paradicsomleves</h3>
+                    <p>Friss házi leves. 40 perc, 4 adag</p>
+                </a>
+            </div>
+
+            <h2 class="szekciocim">Látnivalók</h2>
+            <div class="fooldal-racs">
+                <a href="#latnivalok" class="fooldal-kartya">
+                    <h3>Magyar Nemzeti Múzeum</h3>
+                    <p>Kedvezményes belépő nyugdíjasoknak.</p>
+                </a>
+                <a href="#latnivalok" class="fooldal-kartya">
+                    <h3>Budai Vár és Mátyás-templom</h3>
+                    <p>Gyönyörű sétahely, lifttel is megközelíthető.</p>
+                </a>
+            </div>
+        </div>
+
+        <div id="hirek" class="oldal">
+            <h2 class="szekciocim">Hírek</h2>
+            <div class="hirek-lista">
+                <div class="hirkartya">
+                    <span class="kategoria-cimke">Egészség</span>
+                    <h3>Tavaszi séták jótékony hatása az idősek szívére</h3>
+                    <p>Az orvosok szerint napi 30 perces gyaloglás a friss levegőn csökkenti a szív- és érrendszeri betegségek kockázatát.</p>
+                    <p class="meta">2026. március 30. | Dr. Kovács Mária</p>
+                </div>
+                <div class="hirkartya">
+                    <span class="kategoria-cimke">Kultúra</span>
+                    <h3>Ingyenes koncertek nyugdíjasoknak Budapesten</h3>
+                    <p>Április hónapban több budapesti helyszínen tartanak ingyenes hangversenyeket az idősek számára.</p>
+                    <p class="meta">2026. március 29. | Szerkesztőség</p>
+                </div>
+                <div class="hirkartya">
+                    <span class="kategoria-cimke">Pénzügy</span>
+                    <h3>Nyugdíjak emelkedése – mi várható 2026-ban?</h3>
+                    <p>A nyugdíjszakértők szerint az idei évben 6-8%-os emelés várható.</p>
+                    <p class="meta">2026. március 28. | Nagy Péter</p>
+                </div>
+                <div class="hirkartya">
+                    <span class="kategoria-cimke">Sport</span>
+                    <h3>Magyar labdarúgás: győzelem az Eb-selejtezőn</h3>
+                    <p>A nemzeti tizenegy 2-1-re verte ellenfelét a Puskás Arénában.</p>
+                    <p class="meta">2026. március 29. | Fekete András</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="receptek" class="oldal">
+            <h2 class="szekciocim">Receptek</h2>
+            <div class="receptek-racs">
+                <a href="#recept1" class="recept-kartya">
+                    <img src="kepek/sertesporkolt.jpg" alt="Sertéspörkölt galuskával" />
+                    <div class="recept-body">
+                        <h3>Vasárnapi sertéspörkölt galuskával</h3>
+                        <p>Igazi magyaros pörkölt.</p>
+                        <p class="recept-info">90 perc | 6 adag | Főétel</p>
+                    </div>
+                </a>
+                <a href="#recept2" class="recept-kartya">
+                    <img src="kepek/meggyes_pite.webp" alt="Meggyes pite" />
+                    <div class="recept-body">
+                        <h3>Meggyes pite</h3>
+                        <p>Klasszikus házi sütemény.</p>
+                        <p class="recept-info">60 perc | 8 adag | Desszert</p>
+                    </div>
+                </a>
+                <a href="#recept3" class="recept-kartya">
+                    <img src="kepek/paradicsomleves.webp" alt="Paradicsomleves" />
+                    <div class="recept-body">
+                        <h3>Paradicsomleves</h3>
+                        <p>Friss házi leves.</p>
+                        <p class="recept-info">40 perc | 4 adag | Leves</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div id="recept1" class="oldal">
+            <a href="#receptek" class="vissza-link">Vissza a receptekhez</a>
+            <h2 class="cikk-cim">Vasárnapi sertéspörkölt galuskával</h2>
+            <p class="cikk-meta">90 perc | 6 adag | Főétel</p>
+            <img src="kepek/sertesporkolt.jpg" alt="Sertéspörkölt galuskával" class="cikk-kep" />
+            <div class="hozzavalok">
+                <h3>Hozzávalók</h3>
+                <ul>
+                    <li>1,2 kg sertéshús (lapocka vagy comb)</li>
+                    <li>3 fej hagyma</li>
+                    <li>3 evőkanál pirospaprika</li>
+                    <li>2 evőkanál olaj</li>
+                    <li>2 paradicsom</li>
+                    <li>1 zöldpaprika</li>
+                    <li>Só, bors ízlés szerint</li>
+                    <li>A galuskához: 3 tojás, 300 g liszt, csipet só</li>
+                </ul>
+            </div>
+            <div class="elkeszites">
+                <h3>Elkészítés</h3>
+                <div class="elkeszites-lepesek">
+                    <div class="lepes"><div class="lepes-szam">1</div><div class="lepes-szoveg">A hagymát apróra vágjuk és az olajon aranysárgára pirítjuk.</div></div>
+                    <div class="lepes"><div class="lepes-szam">2</div><div class="lepes-szoveg">Levesszük a tűzről, hozzáadjuk a pirospaprikát, megkeverjük, majd hozzáadjuk a kockára vágott húst.</div></div>
+                    <div class="lepes"><div class="lepes-szam">3</div><div class="lepes-szoveg">Sózzuk, hozzáadjuk a felszeletelt paradicsomot és zöldpaprikát, majd kevés vizet adunk hozzá.</div></div>
+                    <div class="lepes"><div class="lepes-szam">4</div><div class="lepes-szoveg">Lassú tűzön, lefedve kb. 70-80 percig pároljuk, amíg a hús megpuhul.</div></div>
+                    <div class="lepes"><div class="lepes-szam">5</div><div class="lepes-szoveg">A galuskához a tojásokat, lisztet és sót összedolgozzuk, majd lobogó sós vízbe szaggatjuk.</div></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="recept2" class="oldal">
+            <a href="#receptek" class="vissza-link">Vissza a receptekhez</a>
+            <h2 class="cikk-cim">Meggyes pite</h2>
+            <p class="cikk-meta">60 perc | 8 adag | Desszert</p>
+            <img src="kepek/meggyes_pite.webp" alt="Meggyes pite" class="cikk-kep" />
+            <div class="hozzavalok">
+                <h3>Hozzávalók</h3>
+                <ul>
+                    <li>500 g liszt</li>
+                    <li>250 g vaj</li>
+                    <li>200 g porcukor</li>
+                    <li>3 tojás</li>
+                    <li>1 kg meggy (kimagozott)</li>
+                    <li>1 csomag sütőpor</li>
+                    <li>Csipet só</li>
+                </ul>
+            </div>
+            <div class="elkeszites">
+                <h3>Elkészítés</h3>
+                <div class="elkeszites-lepesek">
+                    <div class="lepes"><div class="lepes-szam">1</div><div class="lepes-szoveg">A vajat, cukrot és tojásokat habosra keverjük.</div></div>
+                    <div class="lepes"><div class="lepes-szam">2</div><div class="lepes-szoveg">Hozzáadjuk a lisztet, sütőport és sót, majd összegyúrjuk a tésztát.</div></div>
+                    <div class="lepes"><div class="lepes-szam">3</div><div class="lepes-szoveg">A tészta kétharmadát tepsi aljába nyomkodjuk, rátesszük a meggyet.</div></div>
+                    <div class="lepes"><div class="lepes-szam">4</div><div class="lepes-szoveg">A maradék tésztát ráreszelük, majd 180 fokon 40 percig sütjük.</div></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="recept3" class="oldal">
+            <a href="#receptek" class="vissza-link">Vissza a receptekhez</a>
+            <h2 class="cikk-cim">Paradicsomleves</h2>
+            <p class="cikk-meta">40 perc | 4 adag | Leves</p>
+            <img src="kepek/paradicsomleves.webp" alt="Paradicsomleves" class="cikk-kep" />
+            <div class="hozzavalok">
+                <h3>Hozzávalók</h3>
+                <ul>
+                    <li>1 kg paradicsom</li>
+                    <li>1 fej hagyma</li>
+                    <li>2 gerezd fokhagyma</li>
+                    <li>1 evőkanál olaj</li>
+                    <li>1 liter zöldségleves alap</li>
+                    <li>Só, bors, cukor ízlés szerint</li>
+                    <li>Tejföl a tálaláshoz</li>
+                </ul>
+            </div>
+            <div class="elkeszites">
+                <h3>Elkészítés</h3>
+                <div class="elkeszites-lepesek">
+                    <div class="lepes"><div class="lepes-szam">1</div><div class="lepes-szoveg">A hagymát és fokhagymát olajon megpároljuk.</div></div>
+                    <div class="lepes"><div class="lepes-szam">2</div><div class="lepes-szoveg">Hozzáadjuk a felkockázott paradicsomot, sózzuk, borsozzuk.</div></div>
+                    <div class="lepes"><div class="lepes-szam">3</div><div class="lepes-szoveg">Felöntjük a levessel és 20 percig főzzük.</div></div>
+                    <div class="lepes"><div class="lepes-szam">4</div><div class="lepes-szoveg">Botmixerrel simára keverjük, ízlés szerint cukrozzuk és tejföllel tálaljuk.</div></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="latnivalok" class="oldal">
+            <h2 class="szekciocim">Látnivalók nyugdíjasoknak</h2>
+            <div class="latnivalok-racs">
+                <div class="latnivalo-kartya">
+                    <img src="kepek/nemzeti_muzeum.jpg" alt="Magyar Nemzeti Múzeum" />
+                    <div class="latnivalo-kartya-body">
+                        <h3>Magyar Nemzeti Múzeum</h3>
+                        <p>Magyarország legnagyobb múzeuma. Kedvezményes belépő nyugdíjasoknak.</p>
+                        <p class="helyszin-info">Budapest, Múzeum krt. 14-16.</p>
+                    </div>
+                </div>
+                <div class="latnivalo-kartya">
+                    <img src="kepek/budai_var.jpg" alt="Budai Vár és Mátyás-templom" />
+                    <div class="latnivalo-kartya-body">
+                        <h3>Budai Vár és Mátyás-templom</h3>
+                        <p>Gyönyörű sétahely, lifttel is megközelíthető.</p>
+                        <p class="helyszin-info">Budapest I. kerület</p>
+                    </div>
+                </div>
+                <div class="latnivalo-kartya">
+                    <img src="kepek/margit_sziget.jpg" alt="Margit-sziget" />
+                    <div class="latnivalo-kartya-body">
+                        <h3>Margit-sziget</h3>
+                        <p>Kellemes séták, padok, gyógyfürdő – nyugdíjasok kedvenc pihenőhelye.</p>
+                        <p class="helyszin-info">Budapest XIII. kerület</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <strong>Arany Hírek</strong> – Magyarország vezető nyugdíjas újsága<br />
+        +36 50 117 6305 | info@aranyhirek.hu<br />
+        © 2026 Arany Hírek
+    </footer>
+
+</body>
+</html>
